@@ -1,7 +1,33 @@
-# Getting Started with Create React App
+# React & Material UI (MUI) – Social Media Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Eine moderne, responsive Social-Media-Oberfläche (inklusive **Dark/Light Mode**), entwickelt mit **React** und **Material UI (MUI)**.
 
+## Features
+* **Light & Dark Mode:** Dynamischer Farbwechsel über einen Switch in der Seitenleiste mithilfe von MUI `ThemeProvider` und React `useState`.
+* **Responsive 3-Spalten-Layout:**
+  * **NavBar:** Sticky Header mit Suchleiste, Benachrichtigungs-Badges und interaktivem Benutzer-Menü.
+  * **SideBare:** Feste linke Navigationsleiste mit Icons und Theme-Toggle (auf kleinen Bildschirmen automatisch ausgeblendet).
+  * **Feed:** Karten-Layout (Cards) für Beiträge/Rezepte mit „Gefällt mir“-Herz-Button, Teilen-Icon und **aufklappbarem Detailbereich** (`Collapse`).
+  * **RightSide:** Anzeige von Online-Freunden (`AvatarGroup`), einer Bildergalerie (`ImageList`) und den neuesten Nachrichten.
+* **Strukturierte Trennung:** Saubere Aufteilung in wiederverwendbare Komponenten (`components/`) und lokale Beispieldaten (`data/`).
+
+## Projektstruktur
+```text
+src/
+├── components/
+│   ├── Add.jsx         # Floating-Action-Button / Beitrag erstellen
+│   ├── Feed.jsx        # Hauptbereich mit aufklappbaren Cards
+│   ├── NavBar.jsx      # Obere Navigationsleiste mit Suchfeld & Menü
+│   ├── RightSide.jsx   # Online-Freunde, Galerie & Nachrichten
+│   └── SideBare.jsx    # Linkes Menü mit Dark-Mode-Schalter
+├── data/
+│   ├── AvatarData.jsx  # Beispieldaten für Online-Freunde
+│   ├── Essen.jsx       # Daten für den Feed
+│   ├── ImagesGalary.jsx# Bilder für die Galerie
+│   └── Messages.jsx    # Daten für die Nachrichtenliste
+├── App.js              # Hauptkomponente mit Theme-Steuerung
+├── index.js            # Einstiegspunkt
+└── theme.jsx           # Benutzerdefiniertes MUI-Theme
 ## Available Scripts
 
 In the project directory, you can run:
